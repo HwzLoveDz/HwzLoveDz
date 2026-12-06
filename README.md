@@ -30,7 +30,8 @@ Hardware engineer building open-source gadgets.
 $ ls ~/now/
 ├── 🧸  ai-toys/         # playable hardware · interactive electronics
 ├── ⚡  power-modules/   # DC-DC · BMS · PMIC ···
-└── ⚙️  fpga-bldc/       # brushless motor control · FOC
+├── 🧩  fpga/            # Kintex-7 · PCIe · XDMA
+└── ⚙️  motor-control/   # brushless motors · FOC
 ```
 <!-- ============================================ --> <!-- Stack — grouped by domain --> <!-- ============================================ -->
 🛠 Stack
